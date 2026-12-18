@@ -1,0 +1,2 @@
+RewriteEngine On
+RewriteRule ^([A-Z0-9]{5})$ get-mp3.php?code=$1 [L]

@@ -1,0 +1,315 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #f9f9f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(135deg, #6e8efb, #a777e3);
+    color: white;
+    text-align: center;
+    padding: 2rem 0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    font-size: 2.5rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    animation: fadeIn 1s ease;
+}
+
+.container {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    animation: slideUp 0.8s ease;
+}
+
+h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    color: #333;
+}
+
+.description {
+    margin-bottom: 2rem;
+    color: #666;
+}
+
+.button-container {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+input[type="file"] {
+    display: none;
+}
+
+.btn {
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    outline: none;
+}
+
+.file-btn {
+    background-color: #f0f0f0;
+    color: #333;
+    border: 2px solid #e0e0e0;
+    display: inline-block;
+}
+
+.file-btn:hover {
+    background-color: #e0e0e0;
+    transform: translateY(-2px);
+}
+
+.convert-btn {
+    background: linear-gradient(135deg, #6e8efb, #a777e3);
+    color: white;
+}
+
+.convert-btn:hover {
+    background: linear-gradient(135deg, #5d7fec, #9666d4);
+    box-shadow: 0 4px 12px rgba(110, 142, 251, 0.3);
+    transform: translateY(-2px);
+}
+
+.progress-container {
+    margin: 1.5rem 0;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 10px;
+    background-color: #f0f0f0;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 0 auto;
+}
+
+.progress {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(135deg, #6e8efb, #a777e3);
+    border-radius: 10px;
+    transition: width 0.5s ease;
+}
+
+#result {
+    margin-top: 2rem;
+    padding: 1.5rem;
+    background-color: #f8f9ff;
+    border-radius: 10px;
+    border-left: 4px solid #6e8efb;
+    animation: fadeIn 0.5s ease;
+}
+
+#result.hidden {
+    display: none;
+}
+
+.success {
+    color: #4caf50;
+    font-weight: 500;
+    margin-bottom: 1rem;
+}
+
+.link-container {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    padding: 0.8rem;
+    margin-bottom: 1rem;
+}
+
+#musicLink {
+    width: 100%;
+    padding: 0.5rem;
+    color: #6e8efb;
+    text-decoration: none;
+    word-break: break-all;
+    margin-bottom: 0.8rem;
+}
+
+.copy-btn {
+    background-color: #6e8efb;
+    color: white;
+    padding: 0.5rem 1rem;
+    width: 100%;
+}
+
+.copy-btn:hover {
+    background-color: #5d7fec;
+}
+
+.new-convert-btn {
+    background-color: #f0f0f0;
+    color: #333;
+    margin-top: 1rem;
+}
+
+.new-convert-btn:hover {
+    background-color: #e0e0e0;
+}
+
+.how-to-section {
+    max-width: 800px;
+    margin: 3rem auto;
+    padding: 2rem;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+    animation: slideUp 1s ease;
+}
+
+.how-to-section h2 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.steps-container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+.steps-container p {
+    margin-bottom: 1.2rem;
+    font-size: 0.95rem;
+    color: #555;
+    width: 100%;
+    text-align: left;
+}
+
+footer {
+    text-align: center;
+    padding: 2rem 0;
+    background-color: #f0f0f0;
+    margin-top: 3rem;
+}
+
+footer p {
+    color: #777;
+    font-size: 0.9rem;
+}
+
+.note {
+    margin-top: 0.5rem;
+    font-size: 0.8rem;
+    color: #999;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideUp {
+    from { 
+        transform: translateY(50px);
+        opacity: 0;
+    }
+    to { 
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes progressAnimation {
+    from { width: 0%; }
+    to { width: 100%; }
+}
+
+/* Responsiveness */
+@media (max-width: 768px) {
+    .container, .how-to-section {
+        margin: 1rem;
+        padding: 1.5rem;
+    }
+    
+    .steps-container {
+        width: 95%;
+    }
+    
+    .button-container {
+        flex-direction: column;
+    }
+    
+    .btn {
+        width: 100%;
+        margin-bottom: 0.5rem;
+    }
+}
+
+/* Desktop style for larger screens */
+@media (min-width: 600px) {
+    .link-container {
+        flex-direction: row;
+        align-items: center;
+    }
+    
+    #musicLink {
+        flex: 1;
+        margin-bottom: 0;
+        text-overflow: ellipsis;
+        overflow: hidden;
+        white-space: nowrap;
+    }
+    
+    .copy-btn {
+        width: auto;
+        margin-left: 0.5rem;
+    }
+}
+
+.notification {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 12px 20px;
+    border-radius: 6px;
+    color: white;
+    font-weight: 500;
+    transform: translateX(150%);
+    transition: transform 0.3s ease;
+    z-index: 1000;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.notification.show {
+    transform: translateX(0);
+}
+
+.notification.success {
+    background-color: #4caf50;
+}
+
+.notification.error {
+    background-color: #f44336;
+}
+
+.disabled {
+    opacity: 0.6;
+    cursor: not-allowed !important;
+}

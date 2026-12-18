@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auftrrafi-Verse</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Auftrrafi-Verse</h1>
+    </header>
+    <div class="container">
+        <h2>Konversi MP3 ke Link</h2>
+        <p class="description">Pilih file MP3, tunggu proses konversi, dan dapatkan link Anda.</p>
+        <div class="button-container">
+            <label for="fileInput" class="btn file-btn">Pilih MP3</label>
+            <input type="file" id="fileInput" accept="audio/mp3">
+            <button id="convertButton" class="btn convert-btn">Konversi</button>
+        </div>
+        <div class="progress-container">
+            <div class="progress-bar"><div class="progress"></div></div>
+        </div>
+        <div id="result" class="hidden">
+            <p class="success">Selesai! Ini Link Anda:</p>
+            <div class="link-container">
+                <a id="musicLink" href="#" target="_blank"></a>
+                <button id="copyButton" class="btn copy-btn">Copy Link</button>
+            </div>
+            <button id="newConvertButton" class="btn new-convert-btn">Konversi Lagi</button>
+        </div>
+    </div>
+    <section class="how-to-section">
+        <h2>Bagaimana Cara Mengkonversi?</h2>
+        <div class="steps-container">
+            <p>1. Klik tombol "Pilih MP3" untuk memilih file MP3 dari perangkat Anda. Pastikan file Anda memiliki format MP3 dan ukurannya tidak melebihi batas yang diizinkan.</p>
+            <p>2. Setelah memilih file, klik tombol "Konversi" untuk memulai proses konversi. Proses ini biasanya berjalan cepat, tergantung pada ukuran file Anda.</p>
+            <p>3. Tunggu hingga proses konversi selesai. Status konversi akan ditampilkan pada indikator progres di bawah tombol konversi.</p>
+            <p>4. Setelah proses selesai, Anda akan melihat link yang dapat digunakan untuk mengakses file MP3 Anda secara langsung.</p>
+            <p>5. Klik tombol "Copy Link" untuk menyalin link ke clipboard, sehingga Anda dapat dengan mudah membagikannya atau menyimpannya.</p>
+            <p>6. Jika ingin mengkonversi file lain, cukup klik tombol "Konversi Lagi" untuk memulai proses baru.</p>
+        </div>
+    </section>
+    <footer>
+        <p>© 2025 Auftrrafi-Verse. Semua hak dilindungi.</p>
+        <p class="note">Catatan: Link yang dihasilkan bersifat sementara dan hanya dapat diakses dari perangkat ini.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
